@@ -35,6 +35,9 @@ published: true
 
 pstackは、CursorのエンジニアだったLauren Tanさん（poteto）が公開した、AIエージェント向けのスキル集です。プログラムではなくMarkdownファイルの束で、Cursor公式のリポジトリ（cursor/plugins）にMITライセンスで置かれています。
 
+![pstackの公式リポジトリ](/images/pstack-poteto-mode/repo.png)
+*pstackの公式リポジトリ。READMEの書き出しが「i'm poteto. i'm not a president or ceo, but…」（出典：GitHub cursor/plugins）*
+
 作者は「月に2,500本のPRを本番に出した」という話で知られています。ただしこの数字は本人の自己申告で、時期によって2,000本とも3,000本とも言われていて、中身の多くは新機能ではなく悪いパターンを消す庭仕事だと本人も認めています。私はこの数字を、根拠としては数えていません。
 
 数えているのは、原則の方です。pstackの原則の1つに **prove-it-works** があります。「直したかどうかは実際の成果物で確かめる。代理の確認や自己申告や『コンパイルが通った』は証拠ではない」。冒頭の私の失敗は、この原則がなかった頃の話です。
@@ -95,7 +98,8 @@ Qiitaのkobayashi-fuukiさんの記事では、自分の記事の初稿そのも
 | 原因 | 印刷用CSSの改ページ制御が、modern-navyの表紙要素にだけ効いていなかった |
 | テスト | 追加6件。うち1件は無力だったので作り直し。既存は全通過 |
 
-![poteto-modeの流れ](/images/pstack-poteto-mode/flow.png)
+![pstackのskillsフォルダ](/images/pstack-poteto-mode/skills.png)
+*pstackのskillsフォルダ。中身は全部Markdownファイルで、create-verification-skill や interrogate が並ぶ（出典：GitHub cursor/plugins）*
 
 流れの中で私が見ているのは、差分そのものより先に、TODOに写された手順がどう実行されたかと、出てきた証拠です。差分は、気になる箇所だけ読みます。確認の入口が「差分全部」から「証拠と手順」に変わると、朝に捌ける量がだいぶ変わります。月120時間くらいしかない個人開発の時間では、この差がそのまま「任せられる仕事の量」でした。
 

@@ -3,7 +3,7 @@ title: "pstack実践録 — 証拠だけを受け取る開発の始め方"
 emoji: "🥔"
 type: "tech"
 topics: ["pstack", "claudecode", "cursor", "aiエージェント", "ai"]
-published: true
+published: false
 ---
 
 ![基調講演のサムネイル](/images/pstack-poteto-mode/keynote.jpg)

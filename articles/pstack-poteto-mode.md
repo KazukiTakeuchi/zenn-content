@@ -1,12 +1,13 @@
 ---
-title: "AIの「直しました」を信じるな。壊して、落ちたところを見せさせろ — pstackを個人開発に入れた記録"
+title: "pstack実践録 — 証拠だけを受け取る開発の始め方"
 emoji: "🥔"
 type: "tech"
 topics: ["pstack", "claudecode", "cursor", "aiエージェント", "ai"]
 published: true
 ---
 
-![](/images/pstack-poteto-mode/hero.png)
+![](/images/pstack-poteto-mode/keynote.jpg)
+*Lauren Tanさんの基調講演「All Code Is Slop (Except Mine)」のサムネイル。後ろに見える逆三角形が「poteto pyramid」（出典：YouTube）*
 
 ## コーヒーを淹れて戻ったら、「直しました」が届いていた
 
